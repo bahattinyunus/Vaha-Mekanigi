@@ -156,3 +156,7 @@ Bu müfredat **MIT Lisansı** altında korunmaktadır. Bilgi, su gibi özgürce 
   <b>Vaha Mühendisliği Müfredatı - Bilgiyle Yeşeren Gelecek</b><br>
   <i>Digital Civilization Academy © 2026</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
